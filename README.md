@@ -254,8 +254,11 @@ Four wireframes were created in Canva to plan the Home page and observation prot
 
 - [Home page — desktop](documentation/wireframes/observewise-home-desktop.png)
 - [Home page — mobile](documentation/wireframes/observewise-home-mobile.png)
+- [Home page — tablet](documentation/wireframes/observewise-home-tablet.png)
 - [Observation prototype — desktop](documentation/wireframes/observewise-prototype-desktop.png)
 - [Observation prototype — mobile](documentation/wireframes/observewise-prototype-mobile.png)
+
+A Home page tablet wireframe was added later to extend the responsive design documentation. The original four wireframes have been retained to show the initial planning.
 
 [Read the design rationale, including why Canva and four wireframes were chosen](documentation/wireframes/README.md).
 
