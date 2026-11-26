@@ -9,6 +9,7 @@ The original four wireframes were created in Canva before development to plan Ob
 - [Home page — tablet](observewise-home-tablet.png)
 - [Observation prototype — desktop](observewise-prototype-desktop.png)
 - [Observation prototype — mobile](observewise-prototype-mobile.png)
+- [Observation prototype — tablet](observewise-prototype-tablet.png)
 
 The desktop and mobile layouts show how the content will adapt to different screen sizes. The prototype includes structured observation fields, the child's voice, areas of development, learning and next steps, with a reminder to use fictional information.
 
@@ -31,3 +32,5 @@ The Observation Guide, Student Hub and 404 page will follow the shared design pa
 The Home page tablet wireframe was created after the initial implementation to extend the responsive design documentation. It shows the stacked hero content, three information cards and footer social links. 
 
 The social links were added during development to represent possible future ObserveWise channels. They appear consistently in the footer so they are easy to find without distracting from the observation-writing content. The current website clearly identifies them as demonstration links.
+
+The tablet observation prototype wireframe was created after the initial implementation to extend the responsive design documentation. It contains the form fields in a single column, with the fictional-information reminder before the form and social links in the footer.
