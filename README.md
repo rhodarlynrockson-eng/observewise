@@ -258,8 +258,14 @@ Four wireframes were created in Canva to plan the Home page and observation prot
 - [Observation prototype — desktop](documentation/wireframes/observewise-prototype-desktop.png)
 - [Observation prototype — mobile](documentation/wireframes/observewise-prototype-mobile.png)
 - [Observation prototype — tablet](documentation/wireframes/observewise-prototype-tablet.png)
+- [Observation Guide — desktop](documentation/wireframes/observewise-guide-desktop.png)
+- [Observation Guide — tablet](documentation/wireframes/observewise-guide-tablet.png)
+- [Observation Guide — mobile](documentation/wireframes/observewise-guide-mobile.png)
 
 Home page and observation prototype tablet wireframes were added later to extend the responsive design documentation. The original four wireframes have been retained to show the initial planning.
+
+ The Observation Guide wireframes were created after the initial implementation to plan improvements to the responsive layout. They demonstrate comparison cards and the UK guidance cards arranged for desktop, tablet and mobile screens.
+
 [Read the design rationale, including why Canva and four wireframes were chosen](documentation/wireframes/README.md).
 
 ## Testing
