@@ -20,24 +20,36 @@ The desktop and mobile layouts show how the content will adapt to different scre
 
 ### Why Canva was used
 
-Canva was chosen because its drag-and-drop tools allowed the arrangement of the navigation, content and form fields while developing  the design skills. Duplicating elements helped maintain consistency between layouts while Exporting the designs as PNG files makes them easy to include in the project documentation.
+Canva's drag-and-drop tools made it straightforward to arrange navigation, content and form fields while I developed my design skills. Duplicating elements helped maintain consistency between layouts. Exporting the wireframes as PNG files made them easy to include in the project documentation.
 
 ### Why the original four wireframes were created
 
-Four wireframes cover the Home page and observation prototype, each at desktop and mobile sizes. The Home page introduces ObserveWise and directs users towards its resources. The prototype represents the main observation-writing activity and contains the most detailed form.
+The original four wireframes covered the Home page and observation prototype at desktop and mobile sizes. The Home page introduces ObserveWise and directs users towards its resources. The prototype supports the main observation-writing activity and contains the most detailed form.
 
-These two pages were selected to plan both the introductory experience and the main task. Desktop and mobile versions explore how navigation, spacing and content adapt to different screen widths.
+These pages were selected to plan both the introductory experience and the main task. Desktop and mobile versions explored how navigation, spacing and content could adapt to different screen widths.
 
-The Observation Guide, Student Hub and 404 page will follow the shared design patterns established here. Their layouts will be checked during development through responsive and usability testing.
+The shared navigation, typography and footer established a consistent starting point for the Observation Guide, Student Hub and 404 page. Additional wireframes and responsive testing support further refinement.
 
-### Later additions
+### Later tablet additions
 
-The Home page tablet wireframe was created after the initial implementation to extend the responsive design documentation. It shows the stacked hero content, three information cards and footer social links. 
+The Home page tablet wireframe was created after the initial implementation to extend the responsive design documentation. It shows stacked hero content, three information cards and footer social links.
 
-The social links were added during development to represent possible future ObserveWise channels. They appear consistently in the footer so they are easy to find without distracting from the observation-writing content. The current website clearly identifies them as demonstration links.
+The observation prototype tablet wireframe was also created after the initial implementation. It shows the form fields in a single column, with the fictional-information reminder before the form and social links in the footer.
 
-The tablet observation prototype wireframe was created after the initial implementation to extend the responsive design documentation. It contains the form fields in a single column, with the fictional-information reminder before the form and social links in the footer.
+### Footer social links
 
-The Observation Guide wireframes were created after the initial implementation to plan responsive layout improvements. Grouping examples into cards helps users compare assumptions with objective descriptions and connect possible learning with next steps.
+Social links were added during development to represent possible future ObserveWise channels. Their consistent footer position makes them easy to find without distracting from the observation-writing content.
 
-The proposed layout places paired example cards side by side on desktop and tablet, then stacks them on mobile. UK guidance cards appear four per row on desktop, two on tablet and one on mobile. The mobile wireframe also shows a collapsed navigation menu.
+The website identifies these as demonstration links. They open the platforms' home pages rather than ObserveWise accounts.
+
+### Observation Guide layout refinement
+
+The Observation Guide wireframes were created after the initial implementation to plan improvements to the desktop, tablet and mobile layouts.
+
+The original page presented its guidance in a single text column. Related examples were grouped into cards to make assumptions and objective descriptions easier to compare, and to show the connection between possible learning and next steps.
+
+The revised layout places paired example cards side by side on desktop and tablet, then stacks them on mobile. UK guidance cards appear four per row on desktop, two on tablet and one on mobile. The mobile wireframe also shows a collapsed navigation menu.
+
+The cards were implemented using custom HTML and CSS Grid. They reuse the site's existing colours, borders and rounded corners to maintain a consistent design.
+
+Bootstrap was not used because the layout only required a small number of card styles and responsive grid rules. Custom CSS allowed these to fit the existing stylesheet without adding a framework or overriding its default styles. This approach also deepened the practice of using CSS Grid and media queries, promoting the understanding and explanations how layouts adapts to different screen widths.
