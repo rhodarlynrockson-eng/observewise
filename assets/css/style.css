@@ -237,6 +237,14 @@ header > a {
 main.reading-page {
     max-width: 850px;
 }
+/* Give the guide more room while keeping readable line lengths */
+main.guide-page {
+    max-width: 1000px;
+}
+
+.guide-page p {
+    max-width: 75ch;
+}
 /* Centre the prototype introduction and form */
 main.prototype-page {
     max-width: 814px;
@@ -367,4 +375,48 @@ main.prototype-page {
         display: none;
     }
     
+}
+/* Observation Guide cards */
+.guide-card {
+    min-width: 0;
+    padding: 1.25rem;
+    background-color: #edf6f5;
+    border: 1px solid #d8e2e5;
+    border-radius: 0.75rem;
+    overflow-wrap: anywhere;
+}
+
+.guide-card h3 {
+    margin-top: 0;
+}
+
+.guide-card > :last-child {
+    margin-bottom: 0;
+}
+
+.guide-card ul {
+    padding-left: 1.25rem;
+}
+
+/* Stack cards on mobile */
+.guide-example-grid,
+.guide-resources-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+}
+
+/* Two columns on tablet */
+@media screen and (min-width: 768px) {
+    .guide-example-grid,
+    .guide-resources-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Four UK guidance columns on desktop */
+@media screen and (min-width: 1200px) {
+    .guide-resources-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
 }
