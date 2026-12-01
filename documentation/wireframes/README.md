@@ -13,6 +13,9 @@ The original four wireframes were created in Canva before development to plan Ob
 - [Observation Guide — desktop](observewise-guide-desktop.png)
 - [Observation Guide — tablet](observewise-guide-tablet.png)
 - [Observation Guide — mobile](observewise-guide-mobile.png)
+- [Student Learning Hub — desktop](observewise-students-desktop.png)
+- [Student Learning Hub — tablet](observewise-students-tablet.png)
+- [Student Learning Hub — mobile](observewise-students-mobile.png)
 
 The desktop and mobile layouts show how the content will adapt to different screen sizes. The prototype includes structured observation fields, the child's voice, areas of development, learning and next steps, with a reminder to use fictional information.
 
@@ -35,6 +38,16 @@ The shared navigation, typography and footer established a consistent starting p
 The Home page tablet wireframe was created after the initial implementation to extend the responsive design documentation. It shows stacked hero content, three information cards and footer social links.
 
 The observation prototype tablet wireframe was also created after the initial implementation. It shows the form fields in a single column, with the fictional-information reminder before the form and social links in the footer.
+
+### Student Learning Hub wireframes
+
+These wireframes were created after the initial implementation to document the Student Learning Hub at desktop, tablet and mobile sizes.
+
+The activities follow a single-column sequence: identify assumptions, build a fictional observation and reflect on the writing. This order supports students as they move from reviewing an example to practising independently.
+
+The example answer is shown collapsed so students can attempt the task before revealing it. A link to the Observation Guide provides further support.
+
+The layouts retain the shared header and footer, with a collapsed navigation menu on mobile. Text wraps within the narrower layouts while keeping the same activity order.
 
 ### Footer social links
 

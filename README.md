@@ -261,8 +261,12 @@ Four wireframes were created in Canva to plan the Home page and observation prot
 - [Observation Guide — desktop](documentation/wireframes/observewise-guide-desktop.png)
 - [Observation Guide — tablet](documentation/wireframes/observewise-guide-tablet.png)
 - [Observation Guide — mobile](documentation/wireframes/observewise-guide-mobile.png)
-
+- [Student Learning Hub — desktop](documentation/wireframes/observewise-students-desktop.png)
+- [Student Learning Hub — tablet](documentation/wireframes/observewise-students-tablet.png)
+- [Student Learning Hub — mobile](documentation/wireframes/observewise-students-mobile.png)
 Home page and observation prototype tablet wireframes were added later to extend the responsive design documentation. The original four wireframes have been retained to show the initial planning.
+
+Student Learning Hub wireframes were created after the initial implementation to document the desktop, tablet and mobile layouts. They show the practice activity, expandable example answer, observation-writing steps and reflection questions.
 
  The Observation Guide wireframes were created after the initial implementation to plan improvements to the responsive layout. They demonstrate comparison cards and the UK guidance cards arranged for desktop, tablet and mobile screens.
 
@@ -294,6 +298,19 @@ The nested address initially displayed an unstyled 404 page, and the return link
 **After fixing:**
 
 ![Styled 404 page after the path fix](documentation/screenshots/404-page.png)
+
+### Observation Guide responsive layout
+
+The deployed Observation Guide was checked using Chrome DevTools responsive mode.
+
+| Width | Expected layout | Observed result |
+| --- | --- | --- |
+| 375 px | All cards stacked in one column | Passed; text fitted without clipping or sideways scrolling |
+| 768 px | Example pairs side by side; UK guidance cards two per row | Passed; no text clipping observed |
+| 1440 px | Example pairs side by side; four UK guidance cards in one row | Passed; layout displayed as intended |
+
+During local testing, the preview initially appeared clipped. The viewport and document widths both measured 375 px. Resetting browser zoom and refreshing resolved the clipping without a CSS change.
+
 
 ## Deployment
 
