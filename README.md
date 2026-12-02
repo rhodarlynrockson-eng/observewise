@@ -264,11 +264,17 @@ Four wireframes were created in Canva to plan the Home page and observation prot
 - [Student Learning Hub — desktop](documentation/wireframes/observewise-students-desktop.png)
 - [Student Learning Hub — tablet](documentation/wireframes/observewise-students-tablet.png)
 - [Student Learning Hub — mobile](documentation/wireframes/observewise-students-mobile.png)
+- [404 page — desktop](documentation/wireframes/observewise-404-desktop.png)
+- [404 page — tablet](documentation/wireframes/observewise-404-tablet.png)
+- [404 page — mobile](documentation/wireframes/observewise-404-mobile.png)
+
 Home page and observation prototype tablet wireframes were added later to extend the responsive design documentation. The original four wireframes have been retained to show the initial planning.
 
 Student Learning Hub wireframes were created after the initial implementation to document the desktop, tablet and mobile layouts. They show the practice activity, expandable example answer, observation-writing steps and reflection questions.
 
  The Observation Guide wireframes were created after the initial implementation to plan improvements to the responsive layout. They demonstrate comparison cards and the UK guidance cards arranged for desktop, tablet and mobile screens.
+
+ The 404 page wireframes were created after implementation to document its desktop, tablet and mobile layouts. They show a clear error message and a link back to the Home page, alongside the shared navigation and footer.
 
 [Read the design rationale, including why Canva and four wireframes were chosen](documentation/wireframes/README.md).
 

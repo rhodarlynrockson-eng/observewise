@@ -16,6 +16,9 @@ The original four wireframes were created in Canva before development to plan Ob
 - [Student Learning Hub — desktop](observewise-students-desktop.png)
 - [Student Learning Hub — tablet](observewise-students-tablet.png)
 - [Student Learning Hub — mobile](observewise-students-mobile.png)
+- [404 page — desktop](observewise-404-desktop.png)
+- [404 page — tablet](observewise-404-tablet.png)
+- [404 page — mobile](observewise-404-mobile.png)
 
 The desktop and mobile layouts show how the content will adapt to different screen sizes. The prototype includes structured observation fields, the child's voice, areas of development, learning and next steps, with a reminder to use fictional information.
 
@@ -48,6 +51,14 @@ The activities follow a single-column sequence: identify assumptions, build a fi
 The example answer is shown collapsed so students can attempt the task before revealing it. A link to the Observation Guide provides further support.
 
 The layouts retain the shared header and footer, with a collapsed navigation menu on mobile. Text wraps within the narrower layouts while keeping the same activity order.
+
+### 404 page wireframes
+
+These wireframes were created after implementation to document the custom 404 page at desktop, tablet and mobile sizes.
+
+The layout explains that the requested page could not be found and provides a clear link back to the Home page. Keeping the message brief helps users find their way back to the site's guidance and practice activities.
+
+The shared header and footer maintain consistency with the rest of ObserveWise. Navigation links sit below the logo on the tablet wireframe, while the mobile version shows a collapsed menu. Text wraps within the narrower layouts.
 
 ### Footer social links
 
