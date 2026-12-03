@@ -280,6 +280,26 @@ Student Learning Hub wireframes were created after the initial implementation to
 
 ## Testing
 
+### HTML validation
+
+All five deployed pages were checked using the W3C Nu HTML Checker on 3 December 2026.
+
+| Page | Errors | Warnings | Evidence |
+| --- | --- | --- | --- |
+| Home | 0 | 0 | [Validation result](documentation/screenshots/html-validation-home.png) |
+| Observation Guide | 0 | 0 | [Validation result](documentation/screenshots/html-validation-guide.png) |
+| Student Learning Hub | 0 | 0 | [Validation result](documentation/screenshots/html-validation-students.png) |
+| Observation prototype | 0 | 0 | [Validation result](documentation/screenshots/html-validation-prototype.png) |
+| 404 page | 0 | 0 | [Validation result](documentation/screenshots/html-validation-404.png) |
+
+The Observation Guide returned five informational messages about trailing slashes on void elements. These were not errors or warnings. The attributes were quoted, so no changes were needed.
+
+### CSS validation
+
+The deployed stylesheet, `assets/css/style.css`, was checked using the W3C CSS Validation Service on 3 December 2026. It passed with no errors under the CSS Level 3 + SVG profile.
+
+[View CSS validation result](documentation/screenshots/css-validation.png)
+
 ### Manual testing: Observation prototype
 
 **Observation review — Pass.** I completed the required fields with fictional information and selected **Review observation**. The description, learning demonstrated and possible next steps appeared under their own labels and matched the answers I entered.
@@ -289,8 +309,12 @@ Student Learning Hub wireframes were created after the initial implementation to
 **Spaces-only answers — Pass.** I entered only spaces in each of the four required text fields in turn, keeping the other required answers valid. Each field showed a validation message and prevented the review from opening. After I replaced the spaces with valid text, the review opened.
 
 **JavaScript disabled — Pass.** I disabled JavaScript in Chrome and refreshed the prototype. The page displayed a message asking me to enable JavaScript, and the Review observation button did not submit the form. After I enabled JavaScript and refreshed, the review worked again.
-### Custom 404 page
 
+On 3 December 2026, Chrome DevTools showed no console errors when loading the deployed prototype or attempting empty and spaces-only submissions.
+
+[View spaces-only validation and browser console](documentation/screenshots/prototype-spaces-validation.png)
+
+### Custom 404 page
 **Result Pass after fixing relative paths.**  The  missing pages were tested `/observewise/missing-page.html` and `/observewise/test/missing-page.html` on the deployed website through GITHUB pages.
 
 The nested address initially displayed an unstyled 404 page, and the return link did not take the user back to the homepage e=when the link was clicked on. The relative paths were resolving inside the missing page's folder.
