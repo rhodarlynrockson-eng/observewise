@@ -314,6 +314,45 @@ On 3 December 2026, Chrome DevTools showed no console errors when loading the de
 
 [View spaces-only validation and browser console](documentation/screenshots/prototype-spaces-validation.png)
 
+### Lighthouse testing
+
+All five deployed pages were tested on 3–4 December 2026 using Chrome DevTools Lighthouse in Navigation mode with mobile and desktop emulation.
+
+| Page and test | Performance | Accessibility | Best Practices | SEO |
+| --- | --- | --- | --- | --- |
+| Home — mobile before favicon fix | 88 | 100 | 96 | 100 |
+| Home — mobile after favicon fix | 94 | 100 | 100 | 100 |
+| Home — desktop | 99 | 100 | 100 | 100 |
+| Observation Guide — mobile | 95 | 100 | 100 | 100 |
+| Observation Guide — desktop | 100 | 100 | 100 | 100 |
+| Student Learning Hub — mobile | 98 | 100 | 100 | 100 |
+| Student Learning Hub — desktop | 92 | 100 | 100 | 100 |
+| Observation prototype — mobile | 95 | 100 | 100 | 100 |
+| Observation prototype — desktop | 99 | 100 | 100 | 100 |
+| 404 page — mobile | 99 | 100 | 100 | 100 |
+| 404 page — desktop | 91 | 100 | 100 | 100 |
+
+The initial Home page report identified a failed request for `/favicon.ico`, which returned a 404 error. An SVG favicon was added and linked from all five pages, using a root-relative path on the 404 page to support nested missing addresses. After deployment, the favicon loaded and the repeated audit scored 100 for Best Practices.
+
+An initial desktop audit of the Observation Guide scored 67 for Performance and displayed a warning that Chrome extensions affected the run. The audit was repeated in Incognito mode and scored 100 for Performance. Subsequent audits were also run in Incognito mode to reduce extension interference. No website code was changed between these Guide audits.
+
+Performance scores can vary with network conditions, computer workload and browser settings. The Home page increase from 88 to 94 cannot be attributed solely to the favicon change. These results represent individual test runs.
+
+A score of 100 for automated accessibility checks does not guarantee full accessibility. Manual keyboard and usability checks are also needed.
+
+#### Lighthouse screenshots
+
+- [Home — mobile before favicon fix](documentation/screenshots/lighthouse-home-mobile-before.png)
+- [Home — mobile after favicon fix](documentation/screenshots/lighthouse-home-mobile-after.png)
+- [Home — desktop](documentation/screenshots/lighthouse-home-desktop.png)
+- [Observation Guide — mobile](documentation/screenshots/lighthouse-guide-mobile.png)
+- [Observation Guide — desktop](documentation/screenshots/lighthouse-guide-desktop.png)
+- [Student Learning Hub — mobile](documentation/screenshots/lighthouse-students-mobile.png)
+- [Student Learning Hub — desktop](documentation/screenshots/lighthouse-students-desktop.png)
+- [Observation prototype — mobile](documentation/screenshots/lighthouse-prototype-mobile.png)
+- [Observation prototype — desktop](documentation/screenshots/lighthouse-prototype-desktop.png)
+- [404 page — mobile](documentation/screenshots/lighthouse-404-mobile.png)
+- [404 page — desktop](documentation/screenshots/lighthouse-404-desktop.png)
 ### Custom 404 page
 **Result Pass after fixing relative paths.**  The  missing pages were tested `/observewise/missing-page.html` and `/observewise/test/missing-page.html` on the deployed website through GITHUB pages.
 
