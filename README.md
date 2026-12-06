@@ -390,6 +390,7 @@ The following checks were completed in Chrome on the deployed website on 6 Decem
 | Student Hub example answer | The answer opened and closed with Enter, with focus remaining visible on the summary. |
 | Collapsed navigation menu | Space opened and closed the menu. Tab and Shift + Tab moved between the menu control and navigation links, with visible focus. |
 | Links checked during keyboard testing | Navigation, guidance and demonstration social links opened successfully. |
+| Observation prototype | Completed the form using the keyboard, selected learning areas with Space and opened the review with Enter. Return to editing restored focus to the child identifier and preserved the answers and checkbox selections. |
 
 [Home navigation keyboard focus](documentation/screenshots/keyboard-focus-home.png)
 
