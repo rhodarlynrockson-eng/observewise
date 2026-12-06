@@ -380,6 +380,21 @@ The deployed Observation Guide was checked using Chrome DevTools responsive mode
 
 During local testing, the preview initially appeared clipped. The viewport and document widths both measured 375 px. Resetting browser zoom and refreshing resolved the clipping without a CSS change.
 
+### Keyboard accessibility checks
+
+The following checks were completed in Chrome on the deployed website on 6 December 2026.
+
+| Check | Observed result |
+| --- | --- |
+| Home navigation | The Observation Guide link showed a visible focus outline when reached with Tab and opened with Enter. |
+| Student Hub example answer | The answer opened and closed with Enter, with focus remaining visible on the summary. |
+| Collapsed navigation menu | Space opened and closed the menu. Tab and Shift + Tab moved between the menu control and navigation links, with visible focus. |
+| Links checked during keyboard testing | Navigation, guidance and demonstration social links opened successfully. |
+
+[Home navigation keyboard focus](documentation/screenshots/keyboard-focus-home.png)
+
+[Collapsed-menu keyboard focus](documentation/screenshots/keyboard-focus-mobile-menu.png)
+
 
 ## Deployment
 
