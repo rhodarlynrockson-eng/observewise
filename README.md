@@ -294,6 +294,16 @@ All five deployed pages were checked using the W3C Nu HTML Checker on 3 December
 
 The Observation Guide returned five informational messages about trailing slashes on void elements. These were not errors or warnings. The attributes were quoted, so no changes were needed.
 
+#### Final HTML recheck — 9 December 2026
+
+All five deployed pages were rechecked after the favicon was added. Each page returned no errors or warnings. The Observation Guide still showed five informational messages about trailing slashes on void elements.
+
+- [Home](documentation/screenshots/html-validation-home-final.png)
+- [Observation Guide](documentation/screenshots/html-validation-guide-final.png)
+- [Student Learning Hub](documentation/screenshots/html-validation-students-final.png)
+- [Observation prototype](documentation/screenshots/html-validation-prototype-final.png)
+- [404 page](documentation/screenshots/html-validation-404-final.png)
+
 ### CSS validation
 
 The deployed stylesheet, `assets/css/style.css`, was checked using the W3C CSS Validation Service on 3 December 2026. It passed with no errors under the CSS Level 3 + SVG profile.
