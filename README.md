@@ -406,6 +406,20 @@ The following checks were completed in Chrome on the deployed website on 6 Decem
 
 [Collapsed-menu keyboard focus](documentation/screenshots/keyboard-focus-mobile-menu.png)
 
+### Microsoft Edge testing
+
+The deployed website was checked in Microsoft Edge on Windows on 9 December 2026.
+
+| Check | Observed result |
+| --- | --- |
+| Navigation | Home, Observation Guide, Student Learning Hub and Observation prototype opened successfully. |
+| Student Hub example | The example answer opened and closed. |
+| Narrow-window navigation | The Menu control opened and closed, and its links worked. |
+| Prototype review | The review displayed the entered fictional answers. Return to editing preserved the answers and selected learning areas. |
+| Nested missing page | `/observewise/test/missing-page.html` displayed the styled custom 404 page. Return to the home page opened Home successfully. |
+
+[Edge narrow-window navigation](documentation/screenshots/edge-responsive-menu.png)
+
 
 ## Deployment
 
