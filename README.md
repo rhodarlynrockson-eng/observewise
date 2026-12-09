@@ -23,13 +23,14 @@ ObserveWise aims to:
 - Keep safeguarding, confidentiality and professional judgement central to the concept.
 - Provide an accessible and responsive experience across mobile, tablet and desktop devices.
 
-- ## Research
+## Research
 
 Research was completed to understand the professional requirements of early-years observations and the needs and concerns of potential ObserveWise users.
 
 ### Secondary Research
 
-Secondary research will examine official government guidance, the Early Years Foundation Stage statutory framework and relevant academic literature. The findings will be used to ensure that ObserveWise reflects professional expectations surrounding observation, safeguarding, confidentiality and children's learning and development.
+Secondary research examined official government guidance, the Early Years Foundation Stage statutory framework and relevant academic literature. The findings informed the project's guidance, observation structure and approach to confidentiality and professional judgement.
+
 #### Early Years Foundation Stage Statutory Framework
 
 The [Early Years Foundation Stage statutory framework](https://www.gov.uk/government/publications/early-years-foundation-stage-framework--2) sets the mandatory standards that early-years providers in England must follow. These standards are intended to support children's learning and development, protect their health and safety, and prepare them for school.
@@ -205,7 +206,7 @@ The MoSCoW method was used to prioritise features. This keeps the first version 
 - Accessible form labels, headings, colour contrast and keyboard navigation.
 -  A custom 404 page that helps users return to the website.
 
-- ### Should Have
+### Should Have
 
 - Examples showing the difference between objective and subjective language.
 - Guidance explaining each section of the observation form.
@@ -236,9 +237,9 @@ These features are outside the scope of Project 1 because ObserveWise is current
 
 ## Website Structure
 
-ObserveWise will use a clear multi-page structure so that each audience can find relevant information easily.
+ObserveWise uses a clear multi-page structure so that each audience can find relevant information easily.
 
-### Planned Pages
+### Pages
 
 - **Home (`index.html`)** — introduces ObserveWise, explains its purpose and directs users to the main areas of the website.
 - **Observation Guide (`guide.html`)** — provides guidance on objective language, Child's Voice, safeguarding and effective observation writing.
@@ -246,7 +247,7 @@ ObserveWise will use a clear multi-page structure so that each audience can find
 - **Try the Prototype (`prototype.html`)** — contains the structured early-years observation form.
 - **Custom 404 Page (`404.html`)** — explains that a requested page could not be found and provides a link back to the homepage.
 
-The four main pages will appear in the navigation menu. The 404 page will not appear in the navigation because it is only shown when a user attempts to visit a page that does not exist.
+The four main pages appear in the navigation menu. The 404 page does not appear in the navigation because it is shown when a user visits an address that does not exist.
 
 ## Wireframes
 
@@ -277,6 +278,25 @@ Student Learning Hub wireframes were created after the initial implementation to
  The 404 page wireframes were created after implementation to document its desktop, tablet and mobile layouts. They show a clear error message and a link back to the Home page, alongside the shared navigation and footer.
 
 [Read the design rationale, including why Canva and four wireframes were chosen](documentation/wireframes/README.md).
+
+## Technologies and Tools
+
+| Technology or tool | Use in ObserveWise |
+| --- | --- |
+| HTML5 | Page structure, navigation and labelled form controls. |
+| CSS3 | Colours, spacing, responsive layouts and visible keyboard focus. |
+| JavaScript | Form validation, observation review and return-to-editing behaviour. |
+| Font Awesome | Navigation and social media icons. |
+| VS Code | Writing and editing the project files. |
+| Git and GitHub | Version control and repository hosting. |
+| GitHub Pages | Hosting the deployed website. |
+| Canva | Creating wireframes. |
+| Google Forms | Collecting primary research responses. |
+| Microsoft Paint | Resizing the Home page photograph. |
+| Chrome DevTools and Lighthouse | Responsive checks, console checks and automated audits. |
+| Microsoft Edge | Additional browser testing. |
+| W3C validators | Checking HTML and CSS. |
+| Python 3 | Running a local web server during testing. |
 
 ## Testing
 
@@ -471,6 +491,17 @@ To edit the code, open the cloned `observewise` folder in VS Code. Press **Ctrl 
  These instructions were tested on Windows using Python 3.12. The Home page loaded with its stylesheet and photograph. The directly opened custom 404 page was styled, and its return link opened the local Home page.
 
 ## Credits
+
+### Learning Resources and Development Support
+
+- Code Institute lessons provided the foundation for my HTML, CSS, responsive design and Git workflow.
+- Font Awesome supplied the navigation and social media icons.
+- ChatGPT was used for code explanations, debugging support, testing guidance and reviewing README text.
+- No code was copied or adapted from other websites, tutorials or people beyond the sources acknowledged above.
+
+### Research and Content
+
+The sources linked in the Research section informed the project's purpose and design decisions. The fictional observation examples and practice activities were developed for ObserveWise based on current early years practices.
 
 ### Media
 
